@@ -13,14 +13,10 @@ Agentes de soporte y atención al cliente para pequeños y medianos negocios, co
 
 - **Asesor personal de salud (farmacia)** — ayuda a usuarios a encontrar productos farmacéuticos con recomendaciones personalizadas.
 - **Soporte gimnasio boutique** — soporte integral para clientas de un estudio de fitness.
-  - **Demo en vivo**: https://thebestladiesgym.lovable.app
 
-  <img src="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/f06e27f5-2f75-47a8-b00c-e9ebcdac6d0a/id-preview-bd72e408--08472015-b26a-468c-aefc-709e811bf201.lovable.app-1771237292923.png" alt="Vista previa - gimnasio boutique" width="600"/>
 
 - **Soporte gimnasio — recepción y consultas generales** — resuelve dudas de horarios, clases y membresías.
-  - **Demo en vivo**: https://ejemplodeagentes.lovable.app
 
-  <img src="https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/41d3fe11-8d61-4403-a6a6-b22d65effd1a/id-preview-a53db498--a1815536-9a5d-40ad-b5e4-3b58e2592ccd.lovable.app-1771367659723.png" alt="Vista previa - gimnasio recepción" width="600"/>
 
 - **Soporte para bufete de abogados** — atiende consultas iniciales y agenda de una firma de servicios jurídicos.
   - **Demo en vivo**: https://agentedesoportemg.lovable.app
@@ -33,7 +29,7 @@ Agentes de soporte y atención al cliente para pequeños y medianos negocios, co
 
 ## Notas
 
-Los nombres de clientes reales se omiten por confidencialidad; los nombres mostrados en las demos en vivo son ficticios. Las descripciones reflejan el sector y la función del agente.
+Nombres de negocios anonimizados. Son demos y proyectos personales. Las descripciones reflejan el sector y la función del agente.
 
 ## Stack
 
